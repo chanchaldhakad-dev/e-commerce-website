@@ -1,0 +1,6 @@
+{
+  "name": "eShop Pro Full-Stack",
+  "description": "A comprehensive, high-performance, full-stack eCommerce application built with React, Material UI, Firebase, and Stripe integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
